@@ -20,3 +20,8 @@
 - Merge sort: [here](https://github.com/anjalikaushik20/Problem-solving/blob/master/SortingAlgorithms/merge.cpp)
 - Heap sort: [here](https://github.com/anjalikaushik20/Problem-solving/blob/master/SortingAlgorithms/heap.cpp)
 - Quick sort: [here](https://github.com/anjalikaushik20/Problem-solving/blob/master/SortingAlgorithms/quick.cpp)
+
+
+## Low-level design challenges
+
+[`LLD-Challenges/`](LLD-Challenges/) is a snapshot of the third-party [LLD Playground project](https://github.com/LLD-Playground/LLD-Challenges), included under its MIT license.
